@@ -13,7 +13,7 @@
 // limitations under the License.
 
 cc_library_shared {
-    name: "fingerprint.default",
+    name: "aospfingerprint.default",
     relative_install_path: "hw",
     proprietary: true,
     srcs: ["fingerprint.c"],

@@ -96,7 +96,7 @@ static int vibra_off(vibrator_device_t* vibradev __unused)
     return sendit(0);
 }
 
-static const char LED_DEVICE[] = "/sys/class/leds/vibrator";
+static const char LED_DEVICE[] = "/sys/class/leds/aw_vibrator";
 
 static int write_led_file(const char *file, const char *value)
 {
